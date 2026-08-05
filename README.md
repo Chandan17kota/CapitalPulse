@@ -1,6 +1,6 @@
-# FinFlow — Mutual Fund & SIP Order Processing System
+# CapitalPulse — Mutual Fund & SIP Order Processing System
 
-Welcome to **FinFlow**! This is a complete, production-ready microservices application designed to process mutual fund and SIP (Systematic Investment Plan) orders. It simulates a modern fintech architecture using event-driven design, caching, gRPC, and a clean React frontend.
+Welcome to **CapitalPulse**! This is a complete, production-ready microservices application designed to process mutual fund and SIP (Systematic Investment Plan) orders. It simulates a modern fintech architecture using event-driven design, caching, gRPC, and a clean React frontend.
 
 Whether you are a developer looking to understand the architecture or a tester wanting to see it in action, this guide will walk you through everything from scratch.
 
@@ -8,7 +8,7 @@ Whether you are a developer looking to understand the architecture or a tester w
 
 ## 🏛️ System Architecture
 
-FinFlow is built using a modern decoupled architecture. Below is the system design flowchart detailing how the components interact:
+CapitalPulse is built using a modern decoupled architecture. Below is the system design flowchart detailing how the components interact:
 
 ```mermaid
 graph TD
@@ -99,8 +99,8 @@ You don't need to install Go, Node.js, or any databases to run this. Everything 
 
 **1. Clone the repository and navigate to the project folder:**
 ```bash
-git clone https://github.com/Pranay623/FinFlow
-cd FinFlow
+git clone https://github.com/Chandan17kota/CapitalPulse.git
+cd CapitalPulse
 ```
 
 **2. Start the entire application stack:**
